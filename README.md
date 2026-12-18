@@ -1,49 +1,79 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:06b6d4&height=200&section=header&text=Hi%2C%20I'm%20%E7%A6%BB%E9%B9%A4&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Backend%20Developer%20%7C%20Multi-Agent%20%7C%20Desktop%20Tools%20%7C%20Protocol%20Analysis&descAlignY=62&descSize=16&animation=fadeIn" width="100%" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:06b6d4&height=205&section=header&text=Hi%2C%20I'm%20%E7%A6%BB%E9%B9%A4&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=%E6%B8%B4%E6%9C%9B%E5%81%9A%E4%B8%80%E5%8F%AA%E8%87%AA%E7%94%B1%E7%9A%84%E5%8D%83%E7%BA%B8%E9%B9%A4%EF%BC%8C%E7%BF%B1%E7%BF%94%E4%BA%8E%E5%A4%A9%E5%9C%B0%E9%97%B4&descAlignY=63&descSize=16&animation=fadeIn" width="100%" alt="Header Banner" />
 </div>
 
 <p align="center">
-  <a href="https://github.com/lihe-he">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Building+Multi-Agent+Systems+%26+Java+Backends;Crafting+Clean+Desktop+Tools+with+TypeScript;Exploring+Protocols%2C+Automation+%26+Reverse+Engineering;Welcome+to+lihe-he's+GitHub+Space!" alt="Typing SVG" />
+  <a href="https://qianzhihe-lihe.pages.dev/">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+AI+Agents+%26+Java+Backends;Crafting+Desktop+Apps+with+Electron+%26+TypeScript;Writing+Tech+Notes+at+%E5%8D%83%E7%BA%B8%E9%B9%A4+Blog;Exploring+Protocols%2C+Automation+%26+Reverse+Engineering" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=lihe-he&label=Profile%20Views&color=0ea5e9&style=for-the-badge" alt="Profile Views" />
+  <a href="https://qianzhihe-lihe.pages.dev/">
+    <img src="https://img.shields.io/badge/%E5%8D%83%E7%BA%B8%E9%B9%A4%E5%8D%9A%E5%AE%A2-qianzhihe-0ea5e9?style=for-the-badge&logo=astro&logoColor=white" alt="千纸鹤博客" />
+  </a>
+  <a href="https://qianzhihe-lihe.pages.dev/posts/open-source-project-map/">
+    <img src="https://img.shields.io/badge/%E5%BC%80%E6%BA%90%E5%9C%B0%E5%9B%BE-Project%20Map-10b981?style=for-the-badge&logo=bookstack&logoColor=white" alt="开源项目地图" />
+  </a>
+  <a href="https://qianzhihe-lihe.pages.dev/rss.xml">
+    <img src="https://img.shields.io/badge/RSS-%E8%AE%A2%E9%98%85%E6%9B%B4%E6%96%B0-f97316?style=for-the-badge&logo=rss&logoColor=white" alt="RSS 订阅" />
+  </a>
+  <a href="mailto:2683436727@qq.com">
+    <img src="https://img.shields.io/badge/Email-Contact-ef4444?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=lihe-he&label=Profile%20Views&color=0ea5e9&style=flat-square" alt="Profile Views" />
   <a href="https://github.com/lihe-he?tab=followers">
-    <img src="https://img.shields.io/github/followers/lihe-he?label=Followers&style=for-the-badge&color=6366f1&logo=github" alt="Followers" />
+    <img src="https://img.shields.io/github/followers/lihe-he?label=Followers&style=flat-square&color=6366f1&logo=github" alt="Followers" />
   </a>
   <a href="https://github.com/lihe-he?tab=repositories">
-    <img src="https://img.shields.io/github/stars/lihe-he?affiliations=OWNER&style=for-the-badge&color=f59e0b&logo=github" alt="Total Stars" />
+    <img src="https://img.shields.io/github/stars/lihe-he?affiliations=OWNER&style=flat-square&color=f59e0b&logo=github" alt="Total Stars" />
   </a>
 </p>
 
 ---
 
-### 👨‍💻 About Me
+### 🦢 About Me
 
 ```yaml
 name: 离鹤 (lihe-he)
-role: Software Engineer & Builder
+blog: 千纸鹤 (https://qianzhihe-lihe.pages.dev/)
+role: Software Engineer & AI Builder
 focus:
+  - AI Agent Engineering & Multi-Agent Collaboration
   - Java Backend & Microservices Architecture
-  - Multi-Agent Collaboration Platforms
-  - TypeScript Desktop Applications
+  - TypeScript / Electron Desktop Applications
   - Python Automation & Protocol Reverse Engineering
-motto: Keep building clean, practical, and reliable software.
+motto: 渴望做一只自由的千纸鹤，翱翔于天地间。
 ```
 
 - 🔭 正在构建多 Agent 协作平台与实用桌面效率工具（[`multi-agent`](https://github.com/lihe-he/multi-agent) / [`keyu-desktop`](https://github.com/lihe-he/keyu-desktop)）
-- 🧪 热衷于协议分析、自动化脚本与工程化工具链（[`tsn-protocol`](https://github.com/lihe-he/tsn-protocol) / [`app-recon-toolkit`](https://github.com/lihe-he/app-recon-toolkit)）
-- 🌱 持续探索 AI Agent 工程化、分布式后端架构与开发者效率工具
-- 💬 欢迎交流 Java 后端、Multi-Agent、桌面端开发与协议逆向相关话题
+- 🧪 热衷于协议分析、自动化工具链与 AI 应用折腾（[`tsn-protocol`](https://github.com/lihe-he/tsn-protocol) / [`app-recon-toolkit`](https://github.com/lihe-he/app-recon-toolkit)）
+- ✍️ 在个人博客 [**千纸鹤**](https://qianzhihe-lihe.pages.dev/) 持续记录 AI 技术研究、工程实践与日常随记
+- 🗺️ 想快速了解所有仓库与对应架构笔记？欢迎查看 [**开源项目地图**](https://qianzhihe-lihe.pages.dev/posts/open-source-project-map/)
+
+---
+
+### 📝 Latest Blog Posts · 千纸鹤
+
+<!-- BLOG-POST-LIST:START -->
+- [14 项检查全过了，为什么我还要翻回第一条失败记录？](https://qianzhihe-lihe.pages.dev/posts/agent-review-baseline/)
+- [从 0 到 1 搭建个人博客，给第一次建站的你](https://qianzhihe-lihe.pages.dev/posts/astro-personal-blog-zero-to-one/)
+- [视频播完了，为什么课屿还显示“平台完成待确认”？](https://qianzhihe-lihe.pages.dev/posts/keyu-playback-progress/)
+- [两份改动分别通过测试，放在一起还能用吗？](https://qianzhihe-lihe.pages.dev/posts/agent-source-snapshots/)
+- [把五个开源项目放回一张地图里](https://qianzhihe-lihe.pages.dev/posts/open-source-project-map/)
+<!-- BLOG-POST-LIST:END -->
+
+> 更多技术笔记、生活随记与阅读记录请前往 [**千纸鹤博客**](https://qianzhihe-lihe.pages.dev/) 或订阅 [**RSS**](https://qianzhihe-lihe.pages.dev/rss.xml) ✨
 
 ---
 
 ### 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,py,ts,js,vue,docker,mysql,redis,git,linux&perline=11&theme=dark" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=java,spring,py,ts,js,react,vue,electron,astro,cloudflare,docker,mysql,redis,git,linux&perline=8&theme=dark" alt="Tech Stack" />
 </p>
 
 ---
