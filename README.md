@@ -43,11 +43,7 @@ motto: Keep building clean, practical, and reliable software.
 ### 🛠️ Tech Stack
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,py,ts,js,vue,docker,mysql,redis,git,linux&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,spring,py,ts,js,vue,docker,mysql,redis,git,linux&theme=light" />
-    <img src="https://skillicons.dev/icons?i=java,spring,py,ts,js,vue,docker,mysql,redis,git,linux&theme=dark" alt="Tech Stack" />
-  </picture>
+  <img src="https://skillicons.dev/icons?i=java,spring,py,ts,js,vue,docker,mysql,redis,git,linux&perline=11&theme=dark" alt="Tech Stack" />
 </p>
 
 ---
@@ -103,19 +99,26 @@ motto: Keep building clean, practical, and reliable software.
 
 ### 📊 GitHub Stats
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=lihe-he&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=lihe-he&show_icons=true&theme=default&hide_border=true&rank_icon=github" />
-    <img height="175" src="https://github-stats-extended.vercel.app/api?username=lihe-he&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="lihe-he GitHub Stats" />
-  </picture>
-  &nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=lihe-he&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=lihe-he&layout=compact&langs_count=6&theme=default&hide_border=true" />
-    <img height="175" src="https://github-stats-extended.vercel.app/api/top-langs/?username=lihe-he&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" alt="Top Languages" />
-  </picture>
-</p>
+<div align="center">
+  <table>
+    <tr>
+      <td width="56%" align="center">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=lihe-he&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+          <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=lihe-he&show_icons=true&theme=default&hide_border=true&rank_icon=github" />
+          <img src="https://github-stats-extended.vercel.app/api?username=lihe-he&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="lihe-he GitHub Stats" />
+        </picture>
+      </td>
+      <td width="44%" align="center">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=lihe-he&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" />
+          <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=lihe-he&layout=compact&langs_count=6&theme=default&hide_border=true" />
+          <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=lihe-he&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" alt="Top Languages" />
+        </picture>
+      </td>
+    </tr>
+  </table>
+</div>
 
 <p align="center">
   <picture>
